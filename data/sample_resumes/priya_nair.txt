@@ -1,0 +1,13 @@
+Priya Nair
+Data Analyst
+
+Skills: Python, SQL, Excel, Power BI, Data Visualization, Pandas, Data Cleaning, Statistics.
+
+Projects:
+- Developed sales dashboards in Power BI.
+- Cleaned customer data using Python and pandas.
+- Used SQL to analyze customer retention and revenue trends.
+
+Experience:
+Analytics trainee supporting business reporting and dashboard automation.
+

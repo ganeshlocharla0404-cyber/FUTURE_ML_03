@@ -1,0 +1,13 @@
+Ananya Sharma
+Machine Learning Student
+
+Skills: Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, Natural Language Processing, Data Visualization, Model Evaluation, Git.
+
+Projects:
+- Built a resume screening model using TF-IDF and cosine similarity.
+- Created an exploratory data analysis dashboard with pandas and matplotlib.
+- Trained classification models and evaluated accuracy, precision, recall, and F1-score.
+
+Experience:
+Data Science virtual internship focused on preprocessing, feature engineering, and model reporting.
+

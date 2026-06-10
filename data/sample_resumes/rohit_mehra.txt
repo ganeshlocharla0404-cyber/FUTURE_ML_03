@@ -1,0 +1,13 @@
+Rohit Mehra
+Software Developer
+
+Skills: Java, Spring Boot, REST APIs, MySQL, Git, Docker, HTML, CSS, JavaScript.
+
+Projects:
+- Built a backend inventory management API.
+- Created database schemas and optimized SQL queries.
+- Deployed a web service using Docker.
+
+Experience:
+Backend development internship with focus on API design and database operations.
+

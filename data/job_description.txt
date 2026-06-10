@@ -1,0 +1,14 @@
+Machine Learning Intern
+
+We are looking for a Machine Learning Intern who can help build data-driven products. The candidate should understand Python, machine learning, data preprocessing, exploratory data analysis, SQL, model evaluation, and basic deployment. Experience with scikit-learn, pandas, numpy, natural language processing, and data visualization is preferred.
+
+Responsibilities:
+- Clean and analyze structured and unstructured datasets
+- Build baseline machine learning models
+- Evaluate models using suitable metrics
+- Communicate insights clearly to non-technical stakeholders
+- Collaborate with engineers to integrate ML workflows
+
+Required skills:
+Python, Machine Learning, Data Preprocessing, SQL, Pandas, NumPy, Scikit-learn, NLP, Data Visualization, Model Evaluation
+
